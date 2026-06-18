@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+ <head><script src="/_sdk/telemetry_sdk.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siklus Air: Menjaga Kehidupan di Bumi</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+        body { font-family: 'DM Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Fraunces', serif; }
+        html { scroll-behavior: smooth; }
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .hero-overlay { background: linear-gradient(180deg, rgba(14,85,120,0.4) 0%, rgba(14,85,120,0.7) 100%); }
+        .wave-divider { position: relative; }
+        .wave-divider::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 100%; height: 60px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60'%3E%3Cpath fill='%23f0f9ff' d='M0,30 C360,60 720,0 1080,30 C1260,45 1380,40 1440,30 L1440,60 L0,60 Z'/%3E%3C/svg%3E") no-repeat center; background-size: cover; }
+    </style>
+  <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sky: { 50: '#f0f9ff', 100: '#e0f2fe', 200: '#bae6fd', 300: '#7dd3fc', 400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1', 800: '#075985', 900: '#0c4a6e' },
+                        green: { 50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac', 400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d', 800: '#166534' }
+                    }
+                }
+            }
+        }
+    </script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/resizing_sdk.js" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full min-h-screen bg-sky-50">
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+   <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <span data-template-id="nav-brand" class="canva-text font-bold text-sky-700 text-lg"></span>
+    <div class="hidden md:flex gap-6 text-sm">
+     <a href="#sambutan" class="text-sky-800 hover:text-sky-500 transition">Sambutan</a> <a href="#deskripsi" class="text-sky-800 hover:text-sky-500 transition">Deskripsi</a> <a href="#galeri" class="text-sky-800 hover:text-sky-500 transition">Galeri</a> <a href="#produk" class="text-sky-800 hover:text-sky-500 transition">Produk</a> <a href="#kontak" class="text-sky-800 hover:text-sky-500 transition">Kontak</a>
+    </div>
+   </div>
+  </nav><!-- Hero -->
+  <header class="relative w-full wave-divider" style="min-height: calc(90 * min(var(--vh, 1vh), 1vh));">
+   <img data-template-id="hero-bg" class="canva-image absolute inset-0 w-full h-full object-cover" loading="lazy">
+   <div class="hero-overlay absolute inset-0"></div>
+   <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 pt-24 pb-32" style="min-height: calc(90 * min(var(--vh, 1vh), 1vh));">
+    <img data-template-id="hero-illustration" class="canva-image w-40 h-40 md:w-52 md:h-52 rounded-full object-cover shadow-xl mb-6 border-4 border-white/50" loading="lazy">
+    <h1 data-template-id="hero-title" class="canva-text text-white text-3xl md:text-5xl font-extrabold mb-4 drop-shadow-lg max-w-3xl leading-tight"></h1>
+    <p data-template-id="hero-subtitle" class="canva-text text-sky-100 text-lg md:text-xl mb-8 max-w-xl"></p><a href="#produk" data-template-id="hero-cta" class="canva-button inline-block px-8 py-3 rounded-full font-bold text-lg shadow-lg hover:scale-105 transition-transform"></a>
+   </div>
+  </header>
+  <main class="w-full">
+   <!-- Sambutan -->
+   <section id="sambutan" class="py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+     <h2 data-template-id="sambutan-title" class="canva-text text-sky-800 mb-4"></h2>
+     <p data-template-id="sambutan-text" class="canva-text text-gray-700 leading-relaxed"></p>
+    </div>
+   </section><!-- Prakata -->
+   <section data-template-id="prakata-section" class="canva-section py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+     <h2 data-template-id="prakata-title" class="canva-text text-sky-800 mb-4"></h2>
+     <p data-template-id="prakata-text" class="canva-text text-gray-700 leading-relaxed"></p>
+    </div>
+   </section><!-- Deskripsi Pembelajaran -->
+   <section id="deskripsi" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto fade-in">
+     <h2 data-template-id="deskripsi-title" class="canva-text text-sky-800 text-center mb-6"></h2>
+     <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+       <p data-template-id="deskripsi-text" class="canva-text text-gray-700 leading-relaxed"></p>
+      </div><img data-template-id="deskripsi-image" class="canva-image w-full h-64 object-cover rounded-2xl shadow-lg" loading="lazy">
+     </div>
+    </div>
+   </section><!-- Profil Pengembang -->
+   <section data-template-id="profil-section" class="canva-section py-20 px-6">
+    <div class="max-w-3xl mx-auto fade-in">
+     <h2 data-template-id="profil-title" class="canva-text text-sky-800 text-center mb-8"></h2>
+     <div class="flex flex-col md:flex-row items-center gap-8 bg-white rounded-3xl p-8 shadow-lg">
+      <img data-template-id="profil-photo" class="canva-image w-36 h-36 rounded-full object-cover shadow-md" loading="lazy">
+      <div class="text-center md:text-left">
+       <p data-template-id="profil-nama" class="canva-text font-bold text-sky-900 text-xl mb-1"></p>
+       <p data-template-id="profil-nim" class="canva-text text-gray-600 mb-1"></p>
+       <p data-template-id="profil-rombel" class="canva-text text-gray-600 mb-1"></p>
+       <p data-template-id="profil-prodi" class="canva-text text-gray-600 mb-1"></p>
+       <p data-template-id="profil-fakultas" class="canva-text text-gray-600 mb-1"></p>
+       <p data-template-id="profil-universitas" class="canva-text text-gray-600"></p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Perancangan Media -->
+   <section class="py-20 px-6">
+    <div class="max-w-4xl mx-auto fade-in">
+     <h2 data-template-id="perancangan-title" class="canva-text text-sky-800 text-center mb-6"></h2>
+     <div class="grid md:grid-cols-2 gap-6">
+      <div data-template-id="perancangan-card1" class="canva-card bg-white rounded-2xl p-6 shadow-md">
+       <h3 data-template-id="perancangan-card1-title" class="canva-text text-sky-700 font-bold mb-2"></h3>
+       <p data-template-id="perancangan-card1-text" class="canva-text text-gray-600 text-sm leading-relaxed"></p>
+      </div>
+      <div data-template-id="perancangan-card2" class="canva-card bg-white rounded-2xl p-6 shadow-md">
+       <h3 data-template-id="perancangan-card2-title" class="canva-text text-sky-700 font-bold mb-2"></h3>
+       <p data-template-id="perancangan-card2-text" class="canva-text text-gray-600 text-sm leading-relaxed"></p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Galeri Media -->
+   <section id="galeri" data-template-id="galeri-section" class="canva-section py-20 px-6">
+    <div class="max-w-5xl mx-auto fade-in">
+     <h2 data-template-id="galeri-title" class="canva-text text-sky-800 text-center mb-8"></h2>
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+       <img data-template-id="galeri-img1" class="canva-image w-full h-56 object-cover" loading="lazy">
+       <div class="p-4 bg-white">
+        <p data-template-id="galeri-caption1" class="canva-text text-gray-700 text-sm text-center"></p>
+       </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+       <img data-template-id="galeri-img2" class="canva-image w-full h-56 object-cover" loading="lazy">
+       <div class="p-4 bg-white">
+        <p data-template-id="galeri-caption2" class="canva-text text-gray-700 text-sm text-center"></p>
+       </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+       <img data-template-id="galeri-img3" class="canva-image w-full h-56 object-cover" loading="lazy">
+       <div class="p-4 bg-white">
+        <p data-template-id="galeri-caption3" class="canva-text text-gray-700 text-sm text-center"></p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Produk Multimedia Interaktif -->
+   <section id="produk" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto fade-in">
+     <h2 data-template-id="produk-title" class="canva-text text-sky-800 text-center mb-3"></h2>
+     <p data-template-id="produk-desc" class="canva-text text-gray-600 text-center mb-12 max-w-3xl mx-auto"></p>
+     <div class="grid md:grid-cols-3 gap-6"><a href="#" target="_blank" rel="noopener noreferrer" data-template-id="produk-btn1" class="canva-button group rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 text-center flex flex-col items-center justify-center min-h-56">
+       <div class="text-4xl mb-4 transform group-hover:scale-110 transition-transform duration-300">
+        📊
+       </div><p class="canva-text font-bold text-lg"></p></a> <a href="#" target="_blank" rel="noopener noreferrer" data-template-id="produk-btn2" class="canva-button group rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 text-center flex flex-col items-center justify-center min-h-56">
+       <div class="text-4xl mb-4 transform group-hover:scale-110 transition-transform duration-300">
+        📽️
+       </div><p class="canva-text font-bold text-lg"></p></a> <a href="#" target="_blank" rel="noopener noreferrer" data-template-id="produk-btn3" class="canva-button group rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 text-center flex flex-col items-center justify-center min-h-56">
+       <div class="text-4xl mb-4 transform group-hover:scale-110 transition-transform duration-300">
+        🎥
+       </div><p class="canva-text font-bold text-lg"></p></a>
+     </div>
+    </div>
+   </section><!-- Testimoni -->
+   <section data-template-id="testimoni-section" class="canva-section py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+     <h2 data-template-id="testimoni-title" class="canva-text text-sky-800 mb-8"></h2>
+     <blockquote class="bg-white rounded-3xl p-8 shadow-lg border-l-4 border-sky-400">
+      <p data-template-id="testimoni-quote" class="canva-text text-gray-700 italic text-lg leading-relaxed mb-4"></p><cite data-template-id="testimoni-author" class="canva-text text-sky-600 font-bold not-italic"></cite>
+     </blockquote>
+    </div>
+   </section><!-- Hubungi Kami -->
+   <section id="kontak" class="py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+     <h2 data-template-id="kontak-title" class="canva-text text-sky-800 mb-4"></h2>
+     <p data-template-id="kontak-thanks" class="canva-text text-gray-700 mb-6"></p>
+     <div class="flex flex-col items-center gap-3">
+      <p data-template-id="kontak-email" class="canva-text text-gray-600"><i data-lucide="mail" class="inline w-4 h-4 mr-2"></i></p>
+      <p data-template-id="kontak-instagram" class="canva-text text-gray-600"><i data-lucide="instagram" class="inline w-4 h-4 mr-2"></i></p>
+      <p data-template-id="kontak-info" class="canva-text text-gray-500 text-sm mt-4"></p>
+     </div><a href="#" data-template-id="kontak-cta" class="canva-button inline-block mt-8 px-8 py-3 rounded-full font-bold shadow-md hover:scale-105 transition-transform"></a>
+    </div>
+   </section>
+  </main><!-- Footer -->
+  <footer data-template-id="footer-section" class="canva-footer py-6 px-6 text-center">
+   <p data-template-id="footer-text" class="canva-text text-sm"></p>
+  </footer>
+  <script src="/_sdk/editing_sdk.js"></script>
+  <script>
+        lucide.createIcons();
+
+        // Intersection Observer for fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0de0967049ee9c7',t:'MTc4MTgyNDk1My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
